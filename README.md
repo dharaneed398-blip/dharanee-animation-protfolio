@@ -2,8 +2,6 @@ Dharaneedharan A | Portfolio
 
 Personal portfolio website of Dharaneedharan A, a first-year Artificial Intelligence and Data Science student at KPR Institute of Engineering and Technology, Coimbatore. It is built with plain HTML, CSS and JavaScript, with no frameworks and no build step.
 
-Live site: add your link here after deploying (for example https://dharaneed398-blip.github.io/<repo-name>/)
-
 Features
 3D home page: dots gather into the name and photo, then the scene tilts in 3D with the mouse or touch.
 About: quick facts and clickable skills. Tap a skill to see what it is and where it is used. Skills can be filtered by category.
