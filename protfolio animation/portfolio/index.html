@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dharaneedharan A | AI & Data Science Student</title>
+  <meta name="description" content="Portfolio of Dharaneedharan A, first-year AI & Data Science student at KPR Institute of Engineering and Technology.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top"><div class="wrap">
+    <span>dharaneed398@gmail.com</span><span>+91 70100 56869</span><span>Coimbatore, Tamil Nadu</span>
+  </div></div>
+
+  <header class="bar"><div class="wrap">
+    <a class="brand" href="#home">Dharaneedharan<span>A</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="#home" data-r="home">Home</a>
+      <a href="#about" data-r="about">About</a>
+      <a href="#certificates" data-r="certificates">Certificates</a>
+      <a href="#projects" data-r="projects">Projects</a>
+      <a href="#documents" data-r="documents">Documents</a>
+      <a href="#contact" data-r="contact">Contact</a>
+    </nav>
+  </div></header>
+
+  <main>
+    <!-- HOME -->
+    <section class="view on" id="v-home">
+      <div class="hero3d" id="hero3d">
+        <canvas id="dust" aria-hidden="true"></canvas>
+        <div class="stage-wrap">
+          <div class="stage" id="stage">
+            <div class="layer l-ring" aria-hidden="true"></div>
+            <h1 class="layer l-name" aria-label="Dharaneedharan A"><span aria-hidden="true">Dharaneedharan A</span></h1>
+            <img class="l-person" data-hero src="photo-cutout.webp" alt="Dharaneedharan A in a black suit and navy tie">
+            <div class="layer l-info">
+              <p class="chip">First-year AI &amp; Data Science student at KPRIET</p>
+              <p class="sub">I build IoT and web projects, and I’m working towards becoming a Data Scientist.</p>
+              <div class="cta">
+                <a class="btn y" href="#projects">See my projects</a>
+                <a class="btn o" href="#certificates">My certificates</a>
+                <button type="button" class="btn o" id="hero-ask">Ask me anything</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="fog" aria-hidden="true"></div>
+      </div>
+
+      <div class="wrap tiles">
+        <a class="tile" style="--c:#f2a900" href="Dharaneedharan_A_Resume.pdf" download data-resume>
+          <span class="ic">📄</span><h3>Resume</h3><p>My one-page resume as a PDF.</p><b>Download resume</b>
+        </a>
+        <a class="tile" style="--c:#1565c0" href="#about">
+          <span class="ic">🙋</span><h3>About</h3><p>Who I am, my education and skills.</p><b>Read more</b>
+        </a>
+        <a class="tile" style="--c:#8a4fe0" href="#certificates">
+          <span class="ic">🏅</span><h3>Certificates</h3><p><span id="cert-count">24</span> certificates, hackathons and workshops.</p><b>View all</b>
+        </a>
+        <a class="tile" style="--c:#e4457a" href="#projects">
+          <span class="ic">🚀</span><h3>Projects</h3><p>IoT and AI projects with live links.</p><b>Open projects</b>
+        </a>
+        <a class="tile" style="--c:#12a37f" href="#documents">
+          <span class="ic">🗂️</span><h3>Documents</h3><p>My private vault and DigiLocker.</p><b>Open</b>
+        </a>
+      </div>
+      <div class="wrap"><div class="edrow">
+        <button type="button" class="btn y ed js-photo">Change photo</button>
+        <button type="button" class="btn y ed" id="change-resume">Change resume (PDF)</button>
+        <button type="button" class="btn y ed" id="edit-social">Edit social links</button>
+        <input type="file" id="resume-in" accept="application/pdf" hidden>
+      </div></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="view" id="v-about">
+      <div class="ph"><div class="wrap"><h2>About me</h2><p>Student, builder and learner.</p></div></div>
+      <div class="wrap page">
+        <div class="sec about-top">
+          <div><img src="photo.jpg" data-photo alt="Dharaneedharan A"><div class="edrow"><button type="button" class="btn y ed js-photo">Change photo</button></div><input type="file" id="photo-in" accept="image/*" hidden></div>
+          <p>I’m a first-year Artificial Intelligence and Data Science student at KPR Institute of Engineering and Technology, Coimbatore. I enjoy learning new technologies, building real-world projects, joining hackathons and improving my problem-solving. My goal is to become a Data Scientist.</p>
+        </div>
+
+        <div class="sec" style="--c:#1565c0">
+          <h3>Quick facts</h3>
+          <div class="facts">
+            <div class="fact" style="--c:#1565c0"><b>Education</b>Undergraduate, AI &amp; Data Science, first year, KPRIET</div>
+            <div class="fact" style="--c:#12a37f"><b>From</b>Trichy, Tamil Nadu</div>
+            <div class="fact" style="--c:#f2a900"><b>Languages</b>Tamil, English</div>
+            <div class="fact" style="--c:#e4457a"><b>NCC</b>Selected for the NCC Navy Wing</div>
+            <div class="fact" style="--c:#8a4fe0"><b>Interests</b>AI, Machine Learning, Data Science, IoT, Full Stack Development</div>
+          </div>
+        </div>
+
+        <div class="sec" style="--c:#f2781f" id="skills">
+          <h3>Skills</h3>
+          <div class="edrow"><button type="button" class="btn y ed" id="add-skill">+ Add skill</button></div>
+          <p class="hint">Tap any skill to see what it is and where I use it.</p>
+          <div class="filters" id="filters" role="group" aria-label="Filter skills"></div>
+          <div class="skill-grid" id="skill-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="view" id="v-certificates">
+      <div class="ph"><div class="wrap"><h2>Certificates</h2><p>Courses, hackathons, workshops and community work. Tap a card to open it.</p></div></div>
+      <div class="wrap page">
+        <div class="edrow"><button type="button" class="btn y ed" id="add-cert">+ Add certificate</button></div>
+        <div class="filters" id="cert-filters" role="group" aria-label="Filter certificates"></div>
+        <div class="cgrid" id="cert-grid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="view" id="v-projects">
+      <div class="ph"><div class="wrap"><h2>Projects</h2><p>Tap “Open live project” to see the deployed site.</p></div></div>
+      <div class="wrap page">
+        <div class="edrow"><button type="button" class="btn y ed" id="add-proj">+ Add project</button></div>
+        <div class="pgrid" id="proj-grid"></div>
+      </div>
+    </section>
+
+    <!-- DOCUMENTS (owner only, private) -->
+    <section class="view" id="v-documents">
+      <div class="ph"><div class="wrap"><h2>My documents</h2><p>A private vault for my own papers. Locked with a PIN and saved only in this browser.</p></div></div>
+      <div class="wrap page">
+        <div class="vault-card" id="vault-lock">
+          <h3 id="vl-title">Enter your PIN</h3>
+          <p class="hint" id="vl-hint"></p>
+          <input type="password" id="vl-pin" autocomplete="off" placeholder="PIN (at least 6 characters)">
+          <input type="password" id="vl-pin2" autocomplete="off" placeholder="Repeat PIN" hidden>
+          <button type="button" class="btn b" id="vl-go">Unlock</button>
+          <a class="btn y" href="https://www.digilocker.gov.in/" target="_blank" rel="noopener">Open DigiLocker</a>
+          <button type="button" class="linkbtn" id="vl-reset">Forgot PIN? Erase the vault and start again</button>
+        </div>
+        <div id="vault-main" hidden>
+          <div class="vault-bar">
+            <a class="btn y" href="https://www.digilocker.gov.in/" target="_blank" rel="noopener">Open DigiLocker</a>
+            <button type="button" class="btn b" id="doc-other">+ Add other document</button>
+            <button type="button" class="btn b" id="vl-lock">Lock now</button>
+          </div>
+          <div class="filters" id="who-tabs" role="group" aria-label="Whose documents"></div>
+          <p class="hint vault-note">Use the tabs for your own, your parents’ and your siblings’ papers. Files are encrypted with your PIN and kept only in this browser. They are never uploaded to the website or GitHub, and the export zip does not contain them. If you forget the PIN or clear browser data they cannot be recovered, so keep your originals safe. DigiLocker opens in a new tab because it cannot be shown inside another website.</p>
+          <div class="dgrid" id="doc-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact"><div class="wrap">
+    <div>
+      <h3>Let’s connect</h3>
+      <p><a href="mailto:dharaneed398@gmail.com">dharaneed398@gmail.com</a></p>
+      <p><a href="tel:+917010056869">+91 70100 56869</a></p>
+      <div class="social" id="social"></div>
+      <p>&copy; <span id="year">2026</span> Dharaneedharan A &nbsp; <button type="button" class="linkbtn" id="edit-toggle">Owner mode (edit)</button></p>
+    </div>
+    <a id="wa-share" class="btn wa" href="https://wa.me/" target="_blank" rel="noopener">Share on WhatsApp</a>
+  </div></footer>
+
+  <dialog class="skill-dialog" id="skill-dialog" aria-labelledby="sd-title">
+    <div class="sd-bar" id="sd-bar"></div>
+    <button type="button" class="sd-close" id="sd-close" aria-label="Close">&times;</button>
+    <p class="sd-cat" id="sd-cat"></p>
+    <h3 id="sd-title"></h3>
+    <p class="sd-level" id="sd-level"></p>
+    <h4>What it is</h4>
+    <p id="sd-what"></p>
+    <h4>Where I use it</h4>
+    <p id="sd-use"></p>
+  </dialog>
+
+  <dialog class="cert-dialog" id="cert-dialog" aria-labelledby="cd-title">
+    <button type="button" class="sd-close" id="cd-close" aria-label="Close">&times;</button>
+    <img id="cd-img" alt="">
+    <div class="cd-info">
+      <h3 id="cd-title"></h3>
+      <p id="cd-meta"></p>
+      <a class="btn y" id="cd-dl" href="#" download>Download</a>
+      <a class="btn b" id="cd-verify" href="#" target="_blank" rel="noopener" hidden>Verify online</a>
+    </div>
+  </dialog>
+
+  <template id="demo-tpl">
+    <div class="demo" id="demo" data-state="off">
+      <div class="demo-room" aria-hidden="true"><div class="lamp"></div><div class="fan"><span></span><span></span><span></span></div></div>
+      <div class="demo-side">
+        <p class="demo-status" id="demo-status" aria-live="polite">Room is empty. Lights and fan are off.</p>
+        <button type="button" id="demo-btn" aria-pressed="false">Someone enters the room</button>
+      </div>
+    </div>
+  </template>
+
+  <dialog class="form-dialog" id="form-dialog" aria-labelledby="fd-title">
+    <h3 id="fd-title"></h3>
+    <div id="fd-fields"></div>
+    <div class="fd-actions"><button type="button" class="btn y" id="fd-cancel">Cancel</button><button type="button" class="btn b" id="fd-ok">Save</button></div>
+  </dialog>
+
+  <div class="editbar" id="editbar" hidden>
+    <b>Edit mode</b><small>Changes stay in this browser until you export. Documents are never exported.</small>
+    <button type="button" class="btn y" id="ex-export">Export files for GitHub</button>
+    <button type="button" class="btn o" id="ex-reset">Reset my edits</button>
+    <button type="button" class="btn o" id="ex-done">Done</button>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <button type="button" class="askfab" id="ask-fab" aria-label="Open the portfolio assistant">💬 Ask me</button>
+  <section class="askbox" id="ask-box" hidden aria-label="Portfolio assistant">
+    <header><b>Portfolio assistant</b><button type="button" id="ask-x" aria-label="Close">&times;</button></header>
+    <div class="ask-log" id="ask-log" aria-live="polite"></div>
+    <div class="ask-chips" id="ask-chips"></div>
+    <div class="ask-in"><input id="ask-q" placeholder="Ask about projects, skills, certificates..." autocomplete="off"><button type="button" class="btn b" id="ask-go">Send</button></div>
+  </section>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
